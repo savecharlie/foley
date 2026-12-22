@@ -1,6 +1,6 @@
 ---
 name: foley
-description: Give a game real recorded sounds. Use when a game, prototype or jam entry is silent, when someone asks for sound effects, sfx, foley or audio, when a sound feels wrong, or whenever a new mechanic, creature, tool or button is added (it isn't finished until it has its sound). Hunts Freesound for CC0 and CC BY recordings of ordinary objects, cuts and levels them, hooks them into the game, proves each one fires, writes the credits, and makes a reel for a person to listen to. Never synthesizes unless nothing real can be found.
+description: Give a game real recorded sounds, or redo the ones it has. Use when someone asks to redo, replace or improve a game's sounds, when a game, prototype or jam entry is silent, when someone asks for sound effects, sfx, foley or audio, when a sound feels wrong, or whenever a new mechanic, creature, tool or button is added (it isn't finished until it has its sound). Hunts Freesound for CC0 and CC BY recordings of ordinary objects, cuts and levels them, hooks them into the game, proves each one fires, writes the credits, and makes a reel for a person to listen to. Never synthesizes unless nothing real can be found.
 ---
 
 # Foley
@@ -100,6 +100,14 @@ One file, every sound in the order it happens in play, at game loudness. Write t
 ### 7. Credit people
 
 `build` writes `SOURCES.md` (keep it with the game) and `CREDITS.txt` (paste it on the game's page). CC BY recordists **must** be credited somewhere players can see. Thank the CC0 ones too.
+
+## Redoing a game that already has sound
+
+1. **Find every sound it plays now.** Search the code for audio files, `play(` calls, oscillators and synth libraries, and list each one: what triggers it, which file or synth, and what it's supposed to be. Then list the moments that are silent. Show the person this list before changing anything, and ask which ones they love. Those stay.
+2. **Keep the hooks, change the sounds.** The timing already works. Give the new files the old names where you can, or change the one line that plays each synth.
+3. **Match the old loudness first.** Measure the old files and use their levels as your `db`, so the mix doesn't lurch. Then fix the ones that were wrong.
+4. **Never overwrite the originals.** Put the new set in its own folder and keep the old one until the person says so.
+5. **Make a before and after reel:** old, new, old, new, in play order. That's how they'll decide.
 
 ## Things that went wrong, so they don't have to again
 

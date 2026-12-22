@@ -2,9 +2,7 @@
 
 **Turns your Claude into a foley artist.**
 
-[![A row of game moments and what they really are: a stone hitting a stone is billiard balls](docs/hero.png)](https://savecharlie.github.io/foley/)
-
-**[Tap here to hear it](https://savecharlie.github.io/foley/)**
+**[Hear a set it made](https://savecharlie.github.io/foley/)**
 
 It gives your game real recorded sounds. Works with Claude Code, and with anything else that reads a `SKILL.md`.
 
@@ -18,7 +16,7 @@ Film foley artists snap celery to break a bone. This does that for games. It wor
 | a beetle curls up | pistachio shells |
 | an energy blade switches on | a fluorescent tube starting |
 
-## Install
+## Try it on a game you already made
 
 ```
 npx skills add savecharlie/foley
@@ -26,7 +24,14 @@ npx skills add savecharlie/foley
 
 Or copy the `foley` folder into `~/.claude/skills/`.
 
-You need Python 3 with numpy, ffmpeg, and a free [Freesound API key](https://freesound.org/apiv2/apply) saved in `~/.freesound_api_key`. Then say "this game needs sound".
+You need Python 3 with numpy, ffmpeg, and a free [Freesound API key](https://freesound.org/apiv2/apply) saved in `~/.freesound_api_key`. 
+Then open one of your games in Claude Code and say:
+
+```
+Use the foley skill to redo the sounds in this game. Find every sound it plays and every moment that's silent, swap in real recordings, and make me a reel of before and after.
+```
+
+It lists what's there first, and asks which sounds you love so it can leave them alone. New game with no sound yet? "This game needs sound" works too.
 
 ## What you get
 
