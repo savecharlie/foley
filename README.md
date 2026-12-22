@@ -1,10 +1,12 @@
 # foley
 
+**Turns your Claude into a foley artist.**
+
 [![A row of game moments and what they really are: a stone hitting a stone is billiard balls](docs/hero.png)](https://savecharlie.github.io/foley/)
 
 **[Tap here to hear it](https://savecharlie.github.io/foley/)**
 
-A skill that gives your game real recorded sounds. It works with Claude Code, and with anything else that reads a `SKILL.md`.
+It gives your game real recorded sounds. Works with Claude Code, and with anything else that reads a `SKILL.md`.
 
 Film foley artists snap celery to break a bone. This does that for games. It works out which ordinary object makes the noise, finds a real recording on Freesound, cuts and levels it, hooks it in, checks that it plays, and writes the credits. Then it hands you one file to listen to, because it can't hear and you can.
 
