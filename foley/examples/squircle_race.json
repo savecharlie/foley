@@ -1,0 +1,47 @@
+{
+ "out": "sfx",
+ "src": "sfx_src",
+ "sounds": {
+  "count_1": { "id": 218460, "seconds": 0.35, "db": -17, "highpass": 150, "use": "3, 2, 1" },
+  "go_bell": { "id": 148931, "seconds": 0.6, "db": -15, "highpass": 200, "use": "GO" },
+  "go_latch": { "id": 881852, "seconds": 0.7, "db": -18, "highpass": 90, "use": "the gate drops" },
+  "kick_1": { "id": 275679, "seconds": 0.3, "db": -19, "highpass": 200, "use": "a corner kicks off" },
+  "kick_2": { "id": 547414, "seconds": 0.35, "db": -19, "highpass": 150, "use": "a corner kicks off" },
+  "kick_3": { "id": 421585, "seconds": 0.25, "db": -19, "highpass": 150, "use": "a corner kicks off" },
+  "land_1": { "id": 319222, "seconds": 0.4, "db": -23, "highpass": 90, "use": "landing" },
+  "land_2": { "id": 666673, "seconds": 0.4, "db": -23, "highpass": 90, "use": "landing" },
+  "land_3": { "id": 457741, "seconds": 0.4, "db": -23, "highpass": 90, "use": "landing" },
+  "knock_1": { "id": 539854, "seconds": 0.25, "db": -15, "highpass": 250, "use": "stone hits stone" },
+  "knock_2": { "id": 108615, "seconds": 0.2, "db": -15, "highpass": 250, "use": "stone hits stone" },
+  "knock_3": { "id": 467053, "seconds": 0.35, "db": -15, "highpass": 250, "use": "stone hits stone" },
+  "chute_1": { "id": 755078, "seconds": 0.45, "db": -17, "highpass": 150, "use": "into a chute" },
+  "chute_2": { "id": 661650, "seconds": 0.4, "db": -17, "highpass": 150, "use": "into a chute" },
+  "out_1": { "id": 882264, "seconds": 0.4, "db": -17, "highpass": 150, "use": "out of a chute" },
+  "out_2": { "id": 533740, "seconds": 0.4, "db": -17, "highpass": 150, "use": "out of a chute" },
+  "finish": { "id": 383624, "seconds": 1.6, "db": -17, "highpass": 300, "use": "the flag" },
+  "win": { "id": 99633, "seconds": 4.2, "db": -17, "highpass": 120, "use": "first place", "threshold": 0.08 },
+  "clap": { "id": 462362, "seconds": 3.4, "db": -22, "highpass": 120, "use": "second, third, fourth", "threshold": 0.08 }
+ },
+ "loops": {
+  "roll": { "id": 429104, "seconds": 1.6, "db": -24, "highpass": 120, "use": "rolling on the hill" },
+  "rail": { "id": 770819, "seconds": 2.2, "db": -22, "highpass": 250, "use": "riding the rails" }
+ },
+ "reel": [
+  ["count_1", 0.8],
+  ["count_1", 0.8],
+  ["count_1", 0.8],
+  ["go_bell", 0],
+  ["go_latch", 1.2],
+  ["roll", 3.5],
+  ["kick_1", 0.5],
+  ["land_1", 0.6],
+  ["kick_2", 0.5],
+  ["land_2", 0.6],
+  ["knock_1", 0.5],
+  ["chute_1", 0.3],
+  ["rail", 4.4],
+  ["out_1", 0.9],
+  ["finish", 0],
+  ["win", 4.6]
+ ]
+}
